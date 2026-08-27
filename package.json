@@ -17,6 +17,6 @@
   },
   "homepage": "https://github.com/dehanz13/basic-serverless-lambda#readme",
   "dependencies": {
-    "npm": "9.6.5"
+    "npm": "12.0.2"
   }
 }
